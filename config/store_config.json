@@ -3,11 +3,11 @@
   "owner_name": "Vinoth Kumar",
   "daily_target_inr": 15000,
   "settlement": {
-    "provider": "Razorpay / Instamojo / UPI (T+1 Daily Bank Settlement)",
-    "upi_id": "CONFIGURE_YOUR_UPI_ID@okaxis",
-    "razorpay_payment_page_base": "https://rzp.io/l/CONFIGURE_YOUR_LINK",
+    "provider": "Direct UPI Instant Bank Credit (9787787754@superyes)",
+    "upi_id": "9787787754@superyes",
+    "razorpay_payment_page_base": "",
     "whatsapp_number": "919787787754",
-    "configured": false
+    "configured": true
   },
   "store_base_url": "https://ytamilboys-code.github.io/boss-digital-studio/storefront",
   "digital_products": [

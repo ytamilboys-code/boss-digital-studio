@@ -3,10 +3,10 @@ const FALLBACK_CONFIG = {
   owner_name: "Vinoth Kumar",
   daily_target_inr: 15000,
   settlement: {
-    upi_id: "CONFIGURE_YOUR_UPI_ID@okaxis",
-    razorpay_payment_page_base: "https://rzp.io/l/CONFIGURE_YOUR_LINK",
+    upi_id: "9787787754@superyes",
+    razorpay_payment_page_base: "",
     whatsapp_number: "919787787754",
-    configured: false
+    configured: true
   },
   digital_products: [
     {
@@ -109,13 +109,28 @@ function openCheckout(item, isService) {
   document.getElementById("modal-price").textContent = formatInr(payAmount);
 
   const upiLink = `upi://pay?pa=${encodeURIComponent(cfg.upi_id)}&pn=${encodeURIComponent(activeConfig.owner_name)}&am=${payAmount}&cu=INR&tn=${encodeURIComponent(item.id)}`;
-  const waText = encodeURIComponent(`வணக்கம் ${activeConfig.owner_name}, நான் "${item.title_ta}" (${formatInr(payAmount)}) பெற விரும்புகிறேன்.`);
+  const waText = encodeURIComponent(`வணக்கம் ${activeConfig.owner_name}, நான் "${item.title_ta}" (${formatInr(payAmount)}) UPI (${cfg.upi_id}) வழியாகச் செலுத்தியுள்ளேன் / பெற விரும்புகிறேன்.`);
 
-  document.getElementById("btn-rzp").href = cfg.razorpay_payment_page_base;
+  const rzpBtn = document.getElementById("btn-rzp");
+  const hasRzp = Boolean(cfg.razorpay_payment_page_base && !cfg.razorpay_payment_page_base.includes("CONFIGURE_YOUR"));
+  rzpBtn.hidden = !hasRzp;
+  if (hasRzp) rzpBtn.href = cfg.razorpay_payment_page_base;
+
   document.getElementById("btn-upi").href = upiLink;
+  const copyBtn = document.getElementById("btn-copy-upi");
+  copyBtn.textContent = `📋 UPI ID நகலெடுக்க (${cfg.upi_id})`;
+  copyBtn.onclick = async () => {
+    try {
+      if (navigator.clipboard) await navigator.clipboard.writeText(cfg.upi_id);
+      copyBtn.textContent = `✅ நகலெடுக்கப்பட்டது: ${cfg.upi_id}`;
+    } catch (_) {
+      copyBtn.textContent = `UPI ID: ${cfg.upi_id}`;
+    }
+  };
+
   document.getElementById("btn-wa").href = `https://wa.me/${cfg.whatsapp_number}?text=${waText}`;
   document.getElementById("modal-note").textContent = cfg.configured
-    ? `UPI ID: ${cfg.upi_id} • Razorpay T+1 Daily Settlement Active`
+    ? `Direct Bank UPI: ${cfg.upi_id} • செலுத்தியவுடன் WhatsApp ரசீது அனுப்பினால் உடனடி டெலிவரி!`
     : "குறிப்பு: முதலில் config/store_config.json-இல் உங்கள் உண்மையான Razorpay & UPI விவரங்களை உள்ளிடவும்.";
 
   document.getElementById("checkout-modal").hidden = false;
