@@ -12,6 +12,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body {
   margin: 0;
   font-family: 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
