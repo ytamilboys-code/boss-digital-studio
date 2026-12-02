@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOSS Digital Studio — Tamil AI Products & B2B Automation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="pill">Daily T+1 Bank Settlement Engine (Razorpay / UPI)</span>
+      <h1>BOSS Digital Studio — தமிழ் டிஜிட்டல் தொகுப்புகள் & AI ஆட்டோமேஷன்</h1>
+      <p class="subtitle">
+        TNPSC & தமிழ் பொது அறிவு PDF தொகுப்புகள் (₹199 முதல்) மற்றும் நிறுவனங்களுக்கான Gemini AI & Automated Reels சேவைகள்.
+      </p>
+      <div class="cta-row">
+        <a href="#store" class="btn primary">📘 டிஜிட்டல் ஸ்டோர் (₹199+)</a>
+        <a href="#agency" class="btn secondary">🤖 B2B AI சேவைகள் (₹9,999+)</a>
+      </div>
+      <div id="setup-banner" class="setup-banner" hidden>
+        ⚠️ <strong>Owner Setup Pending:</strong> உங்களுடைய உண்மையான <code>upi_id</code> & <code>razorpay_payment_page_base</code>-ஐ <code>config/store_config.json</code>-இல் பதிவிட்ட பிறகே நேரடிப் பணம் வங்கிக்குச் செல்லும்.
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="planner-card" aria-label="Daily 15000 Goal Calculator">
+      <div class="planner-header">
+        <div>
+          <h2>₹15,000 / நாள் — வருமான இலக்கு கணிப்பான்</h2>
+          <p class="muted">YouTube / Facebook பார்வையாளர்களிலிருந்து தினசரி விற்பனை + B2B ஆர்டர் கணக்கு</p>
+        </div>
+        <div class="target-badge">
+          <span id="daily-total-inr">₹0</span>
+          <small>/ நாள்</small>
+        </div>
+      </div>
+      <div class="sliders">
+        <label>
+          <span>₹199 TNPSC E-Book விற்பனை / நாள்: <strong id="lbl-ebook">25</strong></span>
+          <input id="rng-ebook" type="range" min="0" max="100" value="25" />
+        </label>
+        <label>
+          <span>₹499 / ₹999 Kit விற்பனை / நாள்: <strong id="lbl-kit">4</strong></span>
+          <input id="rng-kit" type="range" min="0" max="30" value="4" />
+        </label>
+        <label>
+          <span>₹9,999–₹14,999 B2B Client (மாதம்): <strong id="lbl-b2b">15</strong></span>
+          <input id="rng-b2b" type="range" min="0" max="45" value="15" />
+        </label>
+      </div>
+      <p id="goal-status" class="goal-status"></p>
+    </section>
+
+    <section id="store" class="section">
+      <div class="sec-head">
+        <h2>📘 டிஜிட்டல் தயாரிப்புகள் (Instant PDF / Code Kit)</h2>
+        <p>Razorpay / UPI மூலம் செலுத்திய உடனே உங்கள் வங்கிக் கணக்கிற்குத் தினசரி (T+1) செட்டில் ஆகும்</p>
+      </div>
+      <div id="products-grid" class="grid"></div>
+    </section>
+
+    <section id="agency" class="section">
+      <div class="sec-head">
+        <h2>🤖 நிறுவனங்களுக்கான B2B AI & Automation சேவைகள்</h2>
+        <p>சிறு/நடுத்தர நிறுவனங்கள், கடைகள், கிளினிக்குகள் & கிரியேட்டர்களுக்கான முழுமையான அமைப்பு</p>
+      </div>
+      <div id="services-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <div id="checkout-modal" class="modal" hidden>
+    <div class="modal-card">
+      <button id="modal-close" class="close-btn" aria-label="Close">✕</button>
+      <h3 id="modal-title">Checkout</h3>
+      <p id="modal-desc" class="muted"></p>
+      <div class="price-box">செலுத்த வேண்டிய தொகை: <strong id="modal-price"></strong></div>
+      <div class="modal-actions">
+        <a id="btn-rzp" href="#" target="_blank" rel="noopener" class="btn primary">Razorpay மூலம் செலுத்துக</a>
+        <a id="btn-upi" href="#" class="btn accent">UPI App வழியாக செலுத்துக</a>
+        <a id="btn-wa" href="#" target="_blank" rel="noopener" class="btn secondary">WhatsApp-இல் விவரம் / ரசீது அனுப்பு</a>
+      </div>
+      <p id="modal-note" class="tiny-note"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 BOSS Digital Studio • Vinoth Kumar • Tamil AI & Automation Solutions</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

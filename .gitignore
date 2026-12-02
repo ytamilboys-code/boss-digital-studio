@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.pdf
+output/report_pages/
+output/products/ebook_pages/
+freelance_pack/guide_pages/
+.DS_Store

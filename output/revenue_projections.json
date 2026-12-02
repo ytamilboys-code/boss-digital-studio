@@ -1,0 +1,51 @@
+{
+  "owner": "Vinoth Kumar",
+  "currency": "INR",
+  "streams": [
+    {
+      "id": "youtube_shorts_ypp",
+      "name_en": "YouTube Shorts & Long-Form AdSense",
+      "name_ta": "YouTube Shorts & வீடியோ விளம்பர வருமானம் (YPP)",
+      "conservative": 750.0,
+      "moderate": 6225.0,
+      "growth": 28250.0
+    },
+    {
+      "id": "google_adsense_blog",
+      "name_en": "Google AdSense Tamil GK & TNPSC Portal",
+      "name_ta": "Google AdSense தமிழ் GK & TNPSC வெப் போர்ட்டல்",
+      "conservative": 1600.0,
+      "moderate": 6900.0,
+      "growth": 26500.0
+    },
+    {
+      "id": "play_store_admob",
+      "name_en": "BOSS AI Apps on Google Play + AdMob & Subscriptions",
+      "name_ta": "BOSS AI Android/Flutter Apps (Play Store + AdMob + Pro)",
+      "conservative": 3115.0,
+      "moderate": 15250.0,
+      "growth": 62300.0
+    },
+    {
+      "id": "gemini_msme_automation",
+      "name_en": "Gemini Enterprise / Cloud AI Automation Services & Hackathons",
+      "name_ta": "Gemini AI B2B ஆட்டோமேஷன் சேவைகள் & ஹேக்கத்தான்",
+      "conservative": 10000,
+      "moderate": 46000,
+      "growth": 135000
+    },
+    {
+      "id": "facebook_cross_post",
+      "name_en": "Facebook Page Reels & Cross-Share Bonus Funnel",
+      "name_ta": "Facebook Reels & Content Monetization (YouTube Traffic Funnel)",
+      "conservative": 200.0,
+      "moderate": 1200.0,
+      "growth": 6000.0
+    }
+  ],
+  "monthly_totals_inr": {
+    "conservative": 15665.0,
+    "moderate": 75575.0,
+    "growth": 258050.0
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "brand_name": "BOSS Digital Studio",
+  "owner_name": "Vinoth Kumar",
+  "daily_target_inr": 15000,
+  "settlement": {
+    "provider": "Razorpay / Instamojo / UPI (T+1 Daily Bank Settlement)",
+    "upi_id": "CONFIGURE_YOUR_UPI_ID@okaxis",
+    "razorpay_payment_page_base": "https://rzp.io/l/CONFIGURE_YOUR_LINK",
+    "whatsapp_number": "919787787754",
+    "configured": false
+  },
+  "store_base_url": "https://ytamilboys-code.github.io/boss-digital-studio/storefront",
+  "digital_products": [
+    {
+      "id": "tnpsc_mega_vol1",
+      "title_ta": "TNPSC & தமிழ் பொது அறிவு மெகா தொகுப்பு (Vol 1 — 64 தலைப்புகள்)",
+      "title_en": "TNPSC & Tamil GK Mega E-Book Bundle (Vol 1 — 64 Topics)",
+      "price_inr": 199,
+      "daily_sales_for_target": 76,
+      "delivery_file": "TNPSC_Tamil_GK_Mega_Bundle_Vol1.pdf",
+      "highlights": [
+        "8 நாட்களின் 24 Infographic ஆய்வுக் குறிப்புகள் + 40 வீடியோ சுருக்கங்கள்",
+        "தமிழ் மன்னர்கள், ISRO விண்வெளி, அறிவியல், இந்திய சுதந்திரப் போராட்டம் & TNPSC வினா-விடை",
+        "மொபைலில் படிக்க எளிதான A4 PDF வடிவம் (Instant Download)"
+      ]
+    },
+    {
+      "id": "media_automation_kit",
+      "title_ta": "YouTube Shorts & Facebook Daily Auto-Publisher Script Pack",
+      "title_en": "Tamil AI Media Automation Engine (Python + FFmpeg Pipeline)",
+      "price_inr": 499,
+      "daily_sales_for_target": 31,
+      "delivery_file": "media-automation-starter",
+      "highlights": [
+        "தினமும் 5 Shorts + 3 Posters உருவாக்கும் முழு Python பைப்லைன்",
+        "YouTube-to-Facebook Cross-Share & Quality Control (QC) ஸ்கிரிப்ட்கள்",
+        "Google AdSense SEO கட்டுரை மாற்றும் Repurposer உடன்"
+      ]
+    },
+    {
+      "id": "boss_ai_app_kit",
+      "title_ta": "BOSS AI Assistant & Voice Workflow Starter Kit",
+      "title_en": "BOSS AI Kotlin/Flutter + VaakFlow Agentic Blueprint Pack",
+      "price_inr": 999,
+      "daily_sales_for_target": 15,
+      "delivery_file": "boss-ai-starter-kit",
+      "highlights": [
+        "Android Jetpack Compose + Flutter UI டெம்ப்ளேட்கள் & GitHub CI Workflow",
+        "Gemini Voice Workflow Architecture (VaakFlow) & Setup Guide",
+        "நிறுவன கிளையண்ட்களுக்கு Customize செய்து விற்கலாம்"
+      ]
+    }
+  ],
+  "b2b_services": [
+    {
+      "id": "reels_agency_setup",
+      "title_ta": "நிறுவனங்களுக்கான Automated Tamil Reels & Posters அமைப்பு",
+      "title_en": "Automated Daily Reels, Posters & Social Cross-Share Setup",
+      "price_inr": 9999,
+      "advance_inr": 2500,
+      "turnaround_days": 3,
+      "deliverables": "30-day content batch + auto-publisher + SEO article generator"
+    },
+    {
+      "id": "voice_whatsapp_agent",
+      "title_ta": "கடை/கிளினிக் AI Voice & WhatsApp Automation (VaakFlow)",
+      "title_en": "Vernacular Voice & WhatsApp Ledger/Booking Agent Setup",
+      "price_inr": 14999,
+      "advance_inr": 5000,
+      "turnaround_days": 5,
+      "deliverables": "Tamil/English voice booking + Google Sheets/Tally webhook + WhatsApp alerts"
+    },
+    {
+      "id": "custom_mobile_app",
+      "title_ta": "நிறுவன பிரத்யேக Android / Flutter மொபைல் ஆப்",
+      "title_en": "Custom Business Android / Flutter App + Cloud Backend",
+      "price_inr": 24999,
+      "advance_inr": 7500,
+      "turnaround_days": 10,
+      "deliverables": "Signed APK/AAB + Play Store checklist + Razorpay UPI checkout integration"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "project_name": "Google & AI Money Earning Engine",
+  "owner": "Vinoth Kumar",
+  "currency": "INR",
+  "usd_to_inr": 84.0,
+  "existing_assets": {
+    "youtube_channel": "Vinoth Boys vlogs (UCkmfLi47MnqmCg21yYhHq_A)",
+    "media_automation_dir": "/data/user/0/ai.antidev/files/home/projects/tamil-ai-media-automation",
+    "android_ide_repo": "https://github.com/ytamilboys-code/boss-ai-ide",
+    "flutter_app_repo": "https://github.com/ytamilboys-code/boss-ai-flutter",
+    "gemini_submission": "VaakFlow (Build with Google Gemini - PS 02)"
+  },
+  "streams": [
+    {
+      "id": "youtube_shorts_ypp",
+      "name_en": "YouTube Shorts & Long-Form AdSense",
+      "name_ta": "YouTube Shorts & வீடியோ விளம்பர வருமானம் (YPP)",
+      "monetization_requirements": "1,000 Subscribers + (10M Shorts views in 90 days OR 4,000 public watch hours in 12 months)",
+      "avg_rpm_inr_shorts_per_1k": 3.5,
+      "avg_rpm_inr_long_per_1k": 45.0,
+      "tiers_monthly_units": {
+        "conservative": {"shorts_views_k": 150, "long_views_k": 5, "sponsorship_inr": 0},
+        "moderate": {"shorts_views_k": 600, "long_views_k": 25, "sponsorship_inr": 3000},
+        "growth": {"shorts_views_k": 2500, "long_views_k": 100, "sponsorship_inr": 15000}
+      }
+    },
+    {
+      "id": "google_adsense_blog",
+      "name_en": "Google AdSense Tamil GK & TNPSC Portal",
+      "name_ta": "Google AdSense தமிழ் GK & TNPSC வெப் போர்ட்டல்",
+      "monetization_requirements": "Custom domain + 20-30 original high-value articles + Privacy/About/Contact pages",
+      "avg_rpm_inr_per_1k_pageviews": 55.0,
+      "tiers_monthly_units": {
+        "conservative": {"pageviews_k": 20, "affiliate_inr": 500},
+        "moderate": {"pageviews_k": 80, "affiliate_inr": 2500},
+        "growth": {"pageviews_k": 300, "affiliate_inr": 10000}
+      }
+    },
+    {
+      "id": "play_store_admob",
+      "name_en": "BOSS AI Apps on Google Play + AdMob & Subscriptions",
+      "name_ta": "BOSS AI Android/Flutter Apps (Play Store + AdMob + Pro)",
+      "monetization_requirements": "Google Play Console ($25 one-time) + 12-tester closed test (personal account) + AdMob account",
+      "admob_ecpm_inr": 65.0,
+      "pro_plan_inr": 149.0,
+      "tiers_monthly_units": {
+        "conservative": {"ad_impressions_k": 25, "pro_subscribers": 10},
+        "moderate": {"ad_impressions_k": 120, "pro_subscribers": 50},
+        "growth": {"ad_impressions_k": 500, "pro_subscribers": 200}
+      }
+    },
+    {
+      "id": "gemini_msme_automation",
+      "name_en": "Gemini Enterprise / Cloud AI Automation Services & Hackathons",
+      "name_ta": "Gemini AI B2B ஆட்டோமேஷன் சேவைகள் & ஹேக்கத்தான்",
+      "monetization_requirements": "Live demo portfolio (VaakFlow + Media Pipeline) + LinkedIn/Upwork/MSME outreach",
+      "tiers_monthly_units": {
+        "conservative": {"clients": 1, "avg_retainer_inr": 10000, "hackathon_ev_inr": 0},
+        "moderate": {"clients": 2, "avg_retainer_inr": 18000, "hackathon_ev_inr": 10000},
+        "growth": {"clients": 4, "avg_retainer_inr": 25000, "hackathon_ev_inr": 35000}
+      }
+    },
+    {
+      "id": "facebook_cross_post",
+      "name_en": "Facebook Page Reels & Cross-Share Bonus Funnel",
+      "name_ta": "Facebook Reels & Content Monetization (YouTube Traffic Funnel)",
+      "monetization_requirements": "Active Page professional dashboard + consistent Reels engagement",
+      "avg_rpm_inr_per_1k": 4.0,
+      "tiers_monthly_units": {
+        "conservative": {"reel_views_k": 50},
+        "moderate": {"reel_views_k": 300},
+        "growth": {"reel_views_k": 1500}
+      }
+    }
+  ]
+}

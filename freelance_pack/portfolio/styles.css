@@ -1,0 +1,37 @@
+:root {
+  --navy: #0f1f3d;
+  --blue: #2563eb;
+  --teal: #0d9488;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --text: #1e293b;
+  --muted: #64748b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.hero { background: linear-gradient(135deg, #0b132b, #1c2541 60%, #0f4c5c); color: #fff; padding: 54px 0 46px; }
+.badge { display: inline-block; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.28); padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; margin-bottom: 14px; }
+.hero h1 { margin: 0 0 12px; font-size: clamp(1.6rem, 3.4vw, 2.4rem); }
+.lead { color: #cbd5e1; max-width: 740px; margin: 0 0 22px; font-size: 1.05rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-block; padding: 11px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 0.95rem; }
+.btn.primary { background: var(--blue); color: #fff; }
+.btn.secondary { background: #fff; color: var(--navy); }
+.btn.whatsapp { background: var(--teal); color: #fff; }
+.btn.full { width: 100%; text-align: center; margin-top: 12px; }
+.section { margin: 38px 0; }
+.section h2 { color: var(--navy); margin-bottom: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+.grid.three { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+.tag { font-size: 0.78rem; font-weight: 700; color: var(--blue); text-transform: uppercase; letter-spacing: 0.04em; }
+.card h3 { margin: 8px 0; color: var(--navy); }
+.card p { color: #475569; font-size: 0.94rem; }
+.card a { color: var(--blue); font-weight: 600; text-decoration: none; }
+.meta { font-size: 0.85rem; color: var(--teal); font-weight: 600; }
+.price-card.featured { border: 2px solid var(--blue); }
+.price { font-size: 1.9rem; font-weight: 800; color: var(--teal); margin: 8px 0 12px; }
+.card ul { padding-left: 18px; margin: 0 0 14px; color: #334155; font-size: 0.92rem; }
+.footer { text-align: center; padding: 28px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; margin-top: 40px; }
