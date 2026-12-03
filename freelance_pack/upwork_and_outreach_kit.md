@@ -2,6 +2,29 @@
 
 Owner: **Vinoth Kumar** | GitHub: `https://github.com/ytamilboys-code`
 
+## 0. Outreach drafts for 2026-12-03
+
+These are unsent drafts. Replace bracketed fields with details from a real listing or business before sending. No client response or revenue is implied.
+
+### Upwork proposal opener
+```text
+Hi [Client Name], I can help with [specific requirement from the listing]. My relevant starting point is [link to the matching public project/sample]. I would first confirm [key scope question], then deliver [small first milestone] with a short handoff note. Would [specific next step] fit your timeline?
+Best,
+Vinoth
+```
+
+### Local business outreach
+```text
+வணக்கம் [பெயர்/நிறுவனம்], உங்கள் [உண்மையில் பார்த்த சேவை/செயல்முறை] குறித்து தொடர்பு கொள்கிறேன். Tamil/English content automation அல்லது booking workflow-ஐ உங்கள் தற்போதைய முறைக்கு ஏற்றவாறு அமைக்க முடியும். முதலில் 15 நிமிட scope call செய்ய விருப்பமா? உங்கள் வசதியான நேரத்தைச் சொல்லுங்கள்.
+நன்றி,
+Vinoth Kumar
+```
+
+### Follow-up (send only after a real initial contact)
+```text
+Hi [Name], following up on my note about [specific requirement]. If this is still active, I can send a concise milestone plan after learning [one relevant detail]. If priorities changed, no worries.
+```
+
 ---
 
 ## 1. Upwork / Contra / Toptal Profile Copy (Ready to Paste)

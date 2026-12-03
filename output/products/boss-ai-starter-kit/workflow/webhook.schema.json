@@ -1,0 +1,1 @@
+{"type":"object","required":["action","fields","request_id"],"properties":{"action":{"type":"string"},"fields":{"type":"object"},"request_id":{"type":"string"},"confirmed_by_user":{"type":"boolean"}}}

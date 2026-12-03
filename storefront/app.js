@@ -14,6 +14,8 @@ const FALLBACK_CONFIG = {
       title_ta: "TNPSC & தமிழ் பொது அறிவு மெகா தொகுப்பு (Vol 1 — 64 தலைப்புகள்)",
       title_en: "TNPSC & Tamil GK Mega E-Book Bundle (Vol 1 — 64 Topics)",
       price_inr: 199,
+      delivery_file: "TNPSC_Tamil_GK_Mega_Bundle_Vol1.pdf",
+      delivery_url: "../output/products/TNPSC_Tamil_GK_Mega_Bundle_Vol1.pdf",
       highlights: [
         "8 நாட்களின் 24 Infographic ஆய்வுக் குறிப்புகள் + 40 வீடியோ சுருக்கங்கள்",
         "தமிழ் மன்னர்கள், ISRO விண்வெளி, அறிவியல் & TNPSC வினா-விடை",
@@ -25,6 +27,8 @@ const FALLBACK_CONFIG = {
       title_ta: "YouTube Shorts & Facebook Daily Auto-Publisher Script Pack",
       title_en: "Tamil AI Media Automation Engine",
       price_inr: 499,
+      delivery_file: "media-automation-starter",
+      delivery_url: "../output/products/media-automation-starter.zip",
       highlights: [
         "தினமும் 5 Shorts + 3 Posters உருவாக்கும் Python பைப்லைன்",
         "YouTube-to-Facebook Cross-Share & QC ஸ்கிரிப்ட்கள்",
@@ -36,6 +40,8 @@ const FALLBACK_CONFIG = {
       title_ta: "BOSS AI Assistant & Voice Workflow Starter Kit",
       title_en: "BOSS AI Kotlin/Flutter + VaakFlow Blueprint Pack",
       price_inr: 999,
+      delivery_file: "boss-ai-starter-kit",
+      delivery_url: "../output/products/boss-ai-starter-kit.zip",
       highlights: [
         "Android Jetpack Compose + Flutter UI டெம்ப்ளேட்கள்",
         "Gemini Voice Workflow Architecture (VaakFlow)",
@@ -74,6 +80,10 @@ function formatInr(val) {
   return "₹" + Math.round(val).toLocaleString("en-IN");
 }
 
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>\"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+}
+
 function updatePlanner() {
   const ebooks = Number(document.getElementById("rng-ebook").value);
   const kits = Number(document.getElementById("rng-kit").value);
@@ -109,7 +119,7 @@ function openCheckout(item, isService) {
   document.getElementById("modal-price").textContent = formatInr(payAmount);
 
   const upiLink = `upi://pay?pa=${encodeURIComponent(cfg.upi_id)}&pn=${encodeURIComponent(activeConfig.owner_name)}&am=${payAmount}&cu=INR&tn=${encodeURIComponent(item.id)}`;
-  const waText = encodeURIComponent(`வணக்கம் ${activeConfig.owner_name}, நான் "${item.title_ta}" (${formatInr(payAmount)}) UPI (${cfg.upi_id}) வழியாகச் செலுத்தியுள்ளேன் / பெற விரும்புகிறேன்.`);
+  const waText = encodeURIComponent(`வணக்கம் ${activeConfig.owner_name}, ${item.title_ta} (${formatInr(payAmount)}) க்கான ரசீதைச் சரிபார்த்து ${isService ? "scope intake விவரம்" : "download link"} அனுப்பவும். கோப்பு: ${item.delivery_file || "service scope"}. UPI: ${cfg.upi_id}`);
 
   const rzpBtn = document.getElementById("btn-rzp");
   const hasRzp = Boolean(cfg.razorpay_payment_page_base && !cfg.razorpay_payment_page_base.includes("CONFIGURE_YOUR"));
@@ -130,7 +140,7 @@ function openCheckout(item, isService) {
 
   document.getElementById("btn-wa").href = `https://wa.me/${cfg.whatsapp_number}?text=${waText}`;
   document.getElementById("modal-note").textContent = cfg.configured
-    ? `Direct Bank UPI: ${cfg.upi_id} • செலுத்தியவுடன் WhatsApp ரசீது அனுப்பினால் உடனடி டெலிவரி!`
+    ? `Direct UPI: ${cfg.upi_id} • UPI கட்டணத்தை தானாகச் சரிபார்க்க முடியாது. ரசீதை WhatsApp-ல் அனுப்பி உறுதிப்படுத்திய பின் கோப்பு/சேவை விவரம் பெறுங்கள்.`
     : "குறிப்பு: முதலில் config/store_config.json-இல் உங்கள் உண்மையான Razorpay & UPI விவரங்களை உள்ளிடவும்.";
 
   document.getElementById("checkout-modal").hidden = false;
@@ -145,14 +155,16 @@ function renderCatalog(cfg) {
   (cfg.digital_products || []).forEach((p) => {
     const el = document.createElement("article");
     el.className = "card";
-    const items = (p.highlights || []).map((h) => `<li>${h}</li>`).join("");
+    const items = (p.highlights || []).map((h) => `<li>${escapeHtml(h)}</li>`).join("");
+    const download = p.delivery_url ? `<p class="muted">📦 ரசீது WhatsApp-ல் சரிபார்த்த பின் பதிவிறக்க இணைப்பு அனுப்பப்படும்.</p>` : `<p class="muted">Delivery file is being prepared.</p>`;
     el.innerHTML = `
       <div>
-        <h3>${p.title_ta}</h3>
+        <h3>${escapeHtml(p.title_ta)}</h3>
         <div class="price">${formatInr(p.price_inr)}</div>
         <ul>${items}</ul>
       </div>
       <button class="btn primary">உடனே வாங்குக (${formatInr(p.price_inr)})</button>
+      ${download}
     `;
     el.querySelector("button").addEventListener("click", () => openCheckout(p, false));
     pGrid.appendChild(el);
@@ -165,11 +177,12 @@ function renderCatalog(cfg) {
     el.className = "card b2b";
     el.innerHTML = `
       <div>
-        <h3>${s.title_ta}</h3>
+        <h3>${escapeHtml(s.title_ta)}</h3>
         <div class="price">${formatInr(s.price_inr)}</div>
         <ul>
-          <li>${s.deliverables}</li>
+          <li>${escapeHtml(s.deliverables)}</li>
           <li>முன்பணம்: ${formatInr(s.advance_inr)} • டெலிவரி: ${s.turnaround_days || 5} நாட்கள்</li>
+          ${s.fulfillment_file ? `<li><a href="../output/products/${escapeHtml(s.fulfillment_file)}" target="_blank" rel="noopener">Fulfillment intake worksheet</a></li>` : ""}
         </ul>
       </div>
       <button class="btn accent">ஆர்டர் புக் செய்க (முன்பணம் ${formatInr(s.advance_inr)})</button>

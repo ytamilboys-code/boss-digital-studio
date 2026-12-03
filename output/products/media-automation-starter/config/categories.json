@@ -1,0 +1,47 @@
+{
+  "project_name": "Tamil AI Knowledge Media Automation",
+  "primary_language": "ta",
+  "secondary_language": "en",
+  "cross_post": {
+    "youtube_to_facebook": true,
+    "share_youtube_link_on_facebook": true,
+    "mode": "reel_and_youtube_link_share",
+    "caption_prefix_ta": "YouTube Shorts-இல் காண்க:"
+  },
+  "schedules": {
+    "facebook": [
+      {"time": "08:00", "slot": "poster_1", "type": "infographic"},
+      {"time": "10:00", "slot": "video_1", "type": "reel"},
+      {"time": "11:30", "slot": "poster_2", "type": "infographic"},
+      {"time": "13:30", "slot": "video_2", "type": "reel"},
+      {"time": "15:00", "slot": "poster_3", "type": "infographic"},
+      {"time": "17:00", "slot": "video_3", "type": "reel"},
+      {"time": "19:00", "slot": "video_4", "type": "reel"},
+      {"time": "21:00", "slot": "video_5", "type": "reel"}
+    ],
+    "youtube": [
+      {"time": "09:00", "slot": "video_1", "type": "short"},
+      {"time": "12:00", "slot": "video_2", "type": "short"},
+      {"time": "15:00", "slot": "video_3", "type": "short"},
+      {"time": "18:00", "slot": "video_4", "type": "short"},
+      {"time": "21:00", "slot": "video_5", "type": "short"}
+    ]
+  },
+  "categories": [
+    {"id": 1, "name_en": "Tamil Kings and Tamil History", "name_ta": "தமிழ் மன்னர்கள் & தமிழ் வரலாறு"},
+    {"id": 2, "name_en": "Indian History and Freedom Fighters", "name_ta": "இந்திய வரலாறு & சுதந்திரப் போராட்ட வீரர்கள்"},
+    {"id": 3, "name_en": "World History and Famous Personalities", "name_ta": "உலக வரலாறு & புகழ்பெற்ற ஆளுமைகள்"},
+    {"id": 4, "name_en": "World Wonders and Amazing Facts", "name_ta": "உலக அதிசயங்கள் & வியப்பூட்டும் தகவல்கள்"},
+    {"id": 5, "name_en": "Famous Diamonds, Gold and Treasures", "name_ta": "புகழ்பெற்ற வைரங்கள், தங்கம் & பொக்கிஷங்கள்"},
+    {"id": 6, "name_en": "Famous Temples and Spiritual Places", "name_ta": "புகழ்பெற்ற கோயில்கள் & ஆன்மீகத் தலங்கள்"},
+    {"id": 7, "name_en": "Tamil Nadu Tourism and Historical Places", "name_ta": "தமிழ்நாடு சுற்றுலா & வரலாற்று இடங்கள்"},
+    {"id": 8, "name_en": "Science and Technology", "name_ta": "அறிவியல் & தொழில்நுட்பம்"},
+    {"id": 9, "name_en": "Space and Universe", "name_ta": "விண்வெளி & பிரபஞ்சம்"},
+    {"id": 10, "name_en": "Geography and Countries", "name_ta": "புவியியல் & நாடுகள்"},
+    {"id": 11, "name_en": "General Knowledge", "name_ta": "பொது அறிவு"},
+    {"id": 12, "name_en": "TNPSC and Competitive Exam Facts", "name_ta": "TNPSC & போட்டித் தேர்வு தகவல்கள்"},
+    {"id": 13, "name_en": "Nature, Animals and Environment", "name_ta": "இயற்கை, விலங்குகள் & சுற்றுச்சூழல்"},
+    {"id": 14, "name_en": "Ancient Civilizations", "name_ta": "பண்டைய நாகரிகங்கள்"},
+    {"id": 15, "name_en": "Interesting Unknown Facts", "name_ta": "அறியப்படாத சுவாரஸ்ய தகவல்கள்"}
+  ]
+}

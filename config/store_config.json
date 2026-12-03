@@ -18,6 +18,7 @@
       "price_inr": 199,
       "daily_sales_for_target": 76,
       "delivery_file": "TNPSC_Tamil_GK_Mega_Bundle_Vol1.pdf",
+      "delivery_url": "../output/products/TNPSC_Tamil_GK_Mega_Bundle_Vol1.pdf",
       "highlights": [
         "8 நாட்களின் 24 Infographic ஆய்வுக் குறிப்புகள் + 40 வீடியோ சுருக்கங்கள்",
         "தமிழ் மன்னர்கள், ISRO விண்வெளி, அறிவியல், இந்திய சுதந்திரப் போராட்டம் & TNPSC வினா-விடை",
@@ -31,6 +32,7 @@
       "price_inr": 499,
       "daily_sales_for_target": 31,
       "delivery_file": "media-automation-starter",
+      "delivery_url": "../output/products/media-automation-starter.zip",
       "highlights": [
         "தினமும் 5 Shorts + 3 Posters உருவாக்கும் முழு Python பைப்லைன்",
         "YouTube-to-Facebook Cross-Share & Quality Control (QC) ஸ்கிரிப்ட்கள்",
@@ -44,6 +46,7 @@
       "price_inr": 999,
       "daily_sales_for_target": 15,
       "delivery_file": "boss-ai-starter-kit",
+      "delivery_url": "../output/products/boss-ai-starter-kit.zip",
       "highlights": [
         "Android Jetpack Compose + Flutter UI டெம்ப்ளேட்கள் & GitHub CI Workflow",
         "Gemini Voice Workflow Architecture (VaakFlow) & Setup Guide",
@@ -59,7 +62,8 @@
       "price_inr": 9999,
       "advance_inr": 2500,
       "turnaround_days": 3,
-      "deliverables": "30-day content batch + auto-publisher + SEO article generator"
+      "deliverables": "30-day content batch + auto-publisher + SEO article generator",
+      "fulfillment_file": "service_fulfillment/reels_agency_setup.md"
     },
     {
       "id": "voice_whatsapp_agent",
@@ -68,7 +72,8 @@
       "price_inr": 14999,
       "advance_inr": 5000,
       "turnaround_days": 5,
-      "deliverables": "Tamil/English voice booking + Google Sheets/Tally webhook + WhatsApp alerts"
+      "deliverables": "Tamil/English voice booking + Google Sheets/Tally webhook + WhatsApp alerts",
+      "fulfillment_file": "service_fulfillment/voice_whatsapp_agent.md"
     },
     {
       "id": "custom_mobile_app",
@@ -77,7 +82,8 @@
       "price_inr": 24999,
       "advance_inr": 7500,
       "turnaround_days": 10,
-      "deliverables": "Signed APK/AAB + Play Store checklist + Razorpay UPI checkout integration"
+      "deliverables": "Signed APK/AAB + Play Store checklist + Razorpay UPI checkout integration",
+      "fulfillment_file": "service_fulfillment/custom_mobile_app.md"
     }
   ]
 }
