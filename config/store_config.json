@@ -12,6 +12,20 @@
   "store_base_url": "https://ytamilboys-code.github.io/boss-digital-studio/storefront",
   "digital_products": [
     {
+      "id": "contract_cashflow_ta",
+      "title_ta": "ஒப்பந்த வேலை மூலம் கணிக்கக்கூடிய பணப்புழக்கம் — தமிழ் வழிகாட்டி",
+      "title_en": "Contract Work Cash-Flow Planning Guide (Tamil)",
+      "price_inr": 99,
+      "daily_sales_for_target": 152,
+      "delivery_file": "contract_cashflow_plan_ta.pdf",
+      "delivery_url": "../freelance_pack/contract_cashflow_plan_ta.pdf",
+      "highlights": [
+        "Fixed-scope pilot, முன்பணம் மற்றும் milestone கட்டணங்களைத் திட்டமிட உதவும்",
+        "Proposal மாதிரிகள், pipeline tracker மற்றும் payout முன்னேற்பாட்டு குறிப்புகள்",
+        "வருமானம் அல்லது வேலை உறுதி அல்ல; திட்டமிடல் வழிகாட்டி மட்டும்"
+      ]
+    },
+    {
       "id": "tnpsc_mega_vol1",
       "title_ta": "TNPSC & தமிழ் பொது அறிவு மெகா தொகுப்பு (Vol 1 — 64 தலைப்புகள்)",
       "title_en": "TNPSC & Tamil GK Mega E-Book Bundle (Vol 1 — 64 Topics)",

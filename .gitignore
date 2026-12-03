@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 *.pdf
+!freelance_pack/contract_cashflow_plan_ta.pdf
 output/report_pages/
 output/products/ebook_pages/
 freelance_pack/guide_pages/
